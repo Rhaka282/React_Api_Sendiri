@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: musicmind-api
+    env: php
+    buildCommand: composer install --no-dev --optimize-autoloader
+    startCommand: php artisan serve --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "true"
+      - key: APP_KEY
+        value: base64:t2wY/B7FfP/K1r3jC6y1h3f5h8V3bG8Yc9wU0z1aB5c=
+      - key: LOG_CHANNEL
+        value: stderr

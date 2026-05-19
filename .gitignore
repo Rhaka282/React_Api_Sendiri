@@ -1,0 +1,33 @@
+# Dependencies
+/client/node_modules
+/musicmind-api/vendor
+/musicmind-api-custom/vendor
+
+# Production builds
+/client/dist
+
+# IDE and OS files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+.DS_Store
+
+# Laravel environment and storage config
+/musicmind-api/.env
+/musicmind-api/.env.backup
+/musicmind-api/storage/app/mood_logs.json
+/musicmind-api/storage/framework
+/musicmind-api/storage/logs
+/musicmind-api/bootstrap/cache
+
+/musicmind-api-custom/.env
+/musicmind-api-custom/.env.backup
+/musicmind-api-custom/storage/app/mood_logs.json
+/musicmind-api-custom/storage/framework
+/musicmind-api-custom/storage/logs
+/musicmind-api-custom/bootstrap/cache
